@@ -1,0 +1,116 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#080808">
+  <meta name="description" content="Waste of Storage. Probably Broken Labs. Shamelessly vibe-coded apps and other questionable decisions.">
+  <title>Waste of Storage — Probably Broken Labs</title>
+  <link rel="icon" href="assets/Waste%20of%20storage%20logo%20black%20bg.png" type="image/png">
+  <link rel="preload" href="assets/fonts/Anton-Regular.ttf" as="font" type="font/ttf" crossorigin>
+  <link rel="stylesheet" href="styles.css">
+  <script src="memes-data.js" defer></script>
+  <script src="hero-chaos.js" defer></script>
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <a class="skip" href="#about" data-i18n="skip">Skip to the damage</a>
+  <header class="site-header">
+    <a class="brand" href="#top" aria-label="Waste of Storage — home" data-label="home">
+      <img src="assets/generated/brand-mark.svg" width="48" height="48" alt="">
+    </a>
+    <nav aria-label="Main navigation" data-label="nav">
+      <a href="#about" data-i18n="navAbout">The damage</a>
+      <a href="#apps" data-i18n="navApps">The junk</a>
+      <a href="#contact" data-i18n="navContact">Contact</a>
+    </nav>
+    <div class="header-controls">
+      <div class="languages" role="group" aria-label="Language / Idioma">
+        <button type="button" data-lang="en" aria-pressed="true" lang="en">EN</button>
+        <span aria-hidden="true">/</span>
+        <button type="button" data-lang="es" aria-pressed="false" lang="es">ES</button>
+      </div>
+      <button class="motion-toggle" type="button" aria-pressed="false" aria-label="Pause animations" data-label="pause"><span class="pause-icon" aria-hidden="true"></span></button>
+    </div>
+  </header>
+  <canvas id="intro-explosions" aria-hidden="true"></canvas>
+
+  <main>
+    <section class="hero" id="top" aria-labelledby="hero-title">
+      <div class="mural-window" aria-hidden="true"><div class="mural-track"><img src="assets/generated/logo-mural-32x9.svg" alt="" fetchpriority="high"><img src="assets/generated/logo-mural-32x9.svg" alt=""></div></div>
+      <div class="hero-shade" aria-hidden="true"></div>
+      <canvas id="meme-chaos" aria-hidden="true"></canvas>
+      <canvas id="bad-sectors" aria-hidden="true"></canvas>
+      <div class="hero-copy">
+        <p class="eyebrow hero-eyebrow"><span class="cross" aria-hidden="true">+</span><span data-i18n="heroLabel">Please Don't Install</span><span class="cross" aria-hidden="true">+</span></p>
+        <h1 id="hero-title" aria-label="Waste of Storage"><span aria-hidden="true" class="glitch title-line" data-text="Waste of">Waste of</span><span aria-hidden="true" class="glitch title-line" data-text="Storage">Storage</span></h1>
+        <p class="hero-subtitle" aria-label="Probably Broken Labs"><span aria-hidden="true" class="glitch" data-text="Probably Broken Labs">Probably Broken Labs</span><span class="cursor" aria-hidden="true">_</span></p>
+        <button type="button" class="corrupt-button" id="corrupt" aria-label="Replay the chaos" data-label="corrupt"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 7v5h-5M19.2 11a7.5 7.5 0 1 0-1.4 6.5M20 12l-3-5"/></svg></button>
+      </div>
+      <div class="hero-foot"><a href="#about" class="scroll-link"><span class="scroll-mark" aria-hidden="true"></span><span data-i18n="scroll">Scroll at your own risk</span></a></div>
+    </section>
+
+    <div class="warning-tape" aria-hidden="true"><div><span data-i18n="tape">[!]... [!]... [!]... [!]... [!]... [!]... [!] I'm the AI that built this landing. The "author" asked me to paste his own prompt here. Prompt begins: Awesome!!! but better remove the "six seven" GIFs and replace them with "happy happy happy" cats (I don't know if you know that meme, but it's a cat that jumps. It's actually the cat from the GIF I sent you: "C:\Users\...\assets\happy_happy_cat.gif" but without the missile or the background heheh) And replace the banana with some other more timeless, neutral meme, or another fucking T-Rex or a UFO, I don't know hahaha. That shitty banana has always grossed me out. By the way, adjust the "in" for all the intro GIFs. Give them no transition. Literally appear in 0 seconds, and have them appear before the initial explosions end. So the explosions cover the exact frame when the other GIFs appear. And make the desktop Scuba Cats three times bigger. [END OF PROMPT] (Yes, that was his fucking prompt...) [!] I liked some of the styles on this goddamn landing page more than the ones on our main brand hahaha fuck my life. </span><span data-i18n="tape">[!]... [!]... [!]... [!]... [!]... [!]... [!] I'm the AI that built this landing. The "author" asked me to paste his own prompt here. Prompt begins: Awesome!!! but better remove the "six seven" GIFs and replace them with "happy happy happy" cats (I don't know if you know that meme, but it's a cat that jumps. It's actually the cat from the GIF I sent you: "C:\Users\...\assets\happy_happy_cat.gif" but without the missile or the background heheh) And replace the banana with some other more timeless, neutral meme, or another fucking T-Rex or a UFO, I don't know hahaha. That shitty banana has always grossed me out. By the way, adjust the "in" for all the intro GIFs. Give them no transition. Literally appear in 0 seconds, and have them appear before the initial explosions end. So the explosions cover the exact frame when the other GIFs appear. And make the desktop Scuba Cats three times bigger. [END OF PROMPT] (Yes, that was his fucking prompt...) [!] I liked some of the styles on this goddamn landing page more than the ones on our main brand hahaha fuck my life. </span><span data-i18n="tape">[!]... [!]... [!]... [!]... [!]... [!]... [!] I'm the AI that built this landing. The "author" asked me to paste his own prompt here. Prompt begins: Awesome!!! but better remove the "six seven" GIFs and replace them with "happy happy happy" cats (I don't know if you know that meme, but it's a cat that jumps. It's actually the cat from the GIF I sent you: "C:\Users\...\assets\happy_happy_cat.gif" but without the missile or the background heheh) And replace the banana with some other more timeless, neutral meme, or another fucking T-Rex or a UFO, I don't know hahaha. That shitty banana has always grossed me out. By the way, adjust the "in" for all the intro GIFs. Give them no transition. Literally appear in 0 seconds, and have them appear before the initial explosions end. So the explosions cover the exact frame when the other GIFs appear. And make the desktop Scuba Cats three times bigger. [END OF PROMPT] (Yes, that was his fucking prompt...) [!] I liked some of the styles on this goddamn landing page more than the ones on our main brand hahaha fuck my life. </span></div></div>
+
+    <section class="about section" id="about" aria-labelledby="about-title">
+      <div class="about-noise" aria-hidden="true"></div>
+      <div class="section-top"><span class="asterisk" aria-hidden="true">✳</span></div>
+      <div class="manifesto">
+        <h2 id="about-title" data-i18n-html="aboutTitle">Closer to a <span class="acid">virus.</span><br>Than a real brand.</h2>
+        <p class="manifesto-note" data-i18n="domain">Yup, I'm not even going to bother buying and setting up a domain for this brand.</p>
+      </div>
+      <div class="confessions">
+        <p><span aria-hidden="true">[ ! ]</span><span data-i18n="engineering">Sometimes I wish I hadn't studied Computer Science.</span></p>
+        <p><span aria-hidden="true">[ / ]</span><span data-i18n="vibecoded">Shamelessly vibe-coded apps. Even this goddamn website.</span></p>
+      </div>
+      <p class="fuck-line" data-i18n-html="fuck"><span class="acid">FUCK</span> THIS ROTTEN INDUSTRY</p>
+    </section>
+
+    <section class="apps section" id="apps" aria-labelledby="apps-title">
+      <div class="apps-texture" aria-hidden="true"></div>
+      <div class="apps-heading"><div class="apps-heading-copy"><div class="section-top storage-summary">
+        <div class="eyebrow storage-total"><span data-i18n="totalStorageLabel">TOTAL WASTED STORAGE:</span><span class="acid">0MB</span><div class="storage-progress" role="progressbar" aria-valuemin="0" aria-valuemax="100" aria-valuenow="75" aria-label="Wasted storage — preview at 75%" data-label="storageDemo"><span></span></div><span class="storage-capacity">0MB</span></div>
+        <p class="eyebrow" data-i18n="appsActivity">0 Releases. 0 Total Downloads.</p>
+        <p class="eyebrow" data-i18n="appsIdeas">5 Ideas.</p>
+      </div>
+      <h2 id="apps-title" data-i18n-html="appsTitle">Meet the<br><span class="outline">Waste</span></h2></div><canvas id="apps-scubas" aria-hidden="true"></canvas></div>
+      <div class="app-carousel" role="region" aria-roledescription="carousel" aria-label="App concepts" data-label="carousel">
+      <div class="app-grid" id="app-track" tabindex="0" aria-label="App concepts" data-label="carousel">
+        <article class="app-card" data-app="scuba-detector">
+          <div class="app-art scuba-art" aria-hidden="true"><div class="app-art-grid"></div><span class="art-label storage-metric" data-i18n="wastedStorage">Wasted storage: 0 MB x 0 Downloads = 0 MB</span><div class="scuba-detector-icon"><span class="radar-ring"></span><span class="radar-sweep"></span><img src="assets/gifs/prepared/scuba-preview.png" alt="" width="165" height="221"></div><span class="art-label" data-i18n-html="scubaArt">SCANNING FOR SCUBA.<br>FOUND SCUBA.</span><span class="art-stamp">SCUBA<br>FOUND.</span></div>
+          <div class="app-content"><div class="app-meta"><span class="concept-label" data-i18n="concept">Unreleased concept</span></div><h3>Scuba detector</h3><p class="app-description" data-i18n="scubaDesc">Detects Scuba</p><div class="store-links"><a class="store-link" data-store="google" data-placeholder="true" aria-disabled="true" tabindex="-1"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m4 3 11 9L4 21Zm0 0 14 8M4 21l14-8m0-2 3 1-3 1"/></svg><span>Google Play<small data-i18n="notReleased">Not released</small></span></a><a class="store-link" data-store="microsoft" data-placeholder="true" aria-disabled="true" tabindex="-1"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 3h8v8H3Zm10 0h8v8h-8ZM3 13h8v8H3Zm10 0h8v8h-8Z"/></svg><span>Microsoft Store<small data-i18n="notReleased">Not released</small></span></a></div><button class="privacy-link" type="button" data-privacy="scuba-detector"><span data-i18n="privacy">Privacy notice</span><span class="tiny-plus" aria-hidden="true">+</span></button></div>
+        </article>
+        <article class="app-card" data-app="spreading">
+          <div class="app-art spreading-art" aria-hidden="true"><div class="app-art-grid"></div><span class="art-label storage-metric" data-i18n="wastedStorage">Wasted storage: 0 MB x 0 Downloads = 0 MB</span><div class="machine-icon"><svg viewBox="0 0 240 180"><path class="machine-arm left-arm" d="M101 91 65 60 24 60M65 60 45 28M65 60 36 94"/><path class="machine-arm right-arm" d="M139 91 175 60 216 60M175 60 195 28M175 60 204 94"/><rect x="77" y="80" width="86" height="65" rx="6"/><path d="M97 80V61h46v19M94 115h52M106 132h28"/><circle cx="92" cy="153" r="10"/><circle cx="148" cy="153" r="10"/></svg></div><span class="art-label" data-i18n-html="spreadingArt">BUY VIRTUAL ITEMS</span><span class="art-stamp">SPREAD<br>IT.</span></div>
+          <div class="app-content"><div class="app-meta"><span class="concept-label" data-i18n="concept">Unreleased concept</span></div><h3>Spreading Machine Simulator</h3><p class="app-description" data-i18n="spreadingDesc">Vending machine simulator</p><div class="store-links"><a class="store-link" data-store="google" data-placeholder="true" aria-disabled="true" tabindex="-1"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m4 3 11 9L4 21Zm0 0 14 8M4 21l14-8m0-2 3 1-3 1"/></svg><span>Google Play<small data-i18n="notReleased">Not released</small></span></a><a class="store-link" data-store="microsoft" data-placeholder="true" aria-disabled="true" tabindex="-1"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 3h8v8H3Zm10 0h8v8h-8ZM3 13h8v8H3Zm10 0h8v8h-8Z"/></svg><span>Microsoft Store<small data-i18n="notReleased">Not released</small></span></a></div><button class="privacy-link" type="button" data-privacy="spreading"><span data-i18n="privacy">Privacy notice</span><span class="tiny-plus" aria-hidden="true">+</span></button></div>
+        </article>
+        <article class="app-card" data-app="tomatoes">
+          <div class="app-art tomatoes-art" aria-hidden="true"><div class="app-art-grid"></div><span class="art-label storage-metric" data-i18n="wastedStorage">Wasted storage: 0 MB x 0 Downloads = 0 MB</span><div class="tomato-podium"><svg viewBox="0 0 240 180"><path class="podium" d="M113 113h98l-9 51h-80ZM157 103V79m-17-8a17 17 0 1 0 34 0 17 17 0 1 0-34 0m-6 42V99h45v14"/><g class="flying-tomato"><path class="tomato-fruit" d="M37 62c-22-14-41 1-35 25 7 28 52 30 65 4 13-27-8-46-30-29Z"/><path class="tomato-leaf" d="m37 62-9-18 15 9 8-16 1 20 17 3-21 9Z"/></g><path class="tomato-trail" d="m7 35 27 8M5 49l13 3"/></svg></div><span class="art-label" data-i18n-html="tomatoesArt">ONE TOMATO.<br>ZERO DIPLOMACY.</span><span class="art-stamp">SPLAT.</span></div>
+          <div class="app-content"><div class="app-meta"><span class="concept-label" data-i18n="concept">Unreleased concept</span></div><h3>Throw Tomatoes to Mexican Leader Simulator</h3><p class="app-description" data-i18n="tomatoesDesc">A tomato. A Mexican leader. Do the math.</p><div class="store-links"><a class="store-link" data-store="google" data-placeholder="true" aria-disabled="true" tabindex="-1"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m4 3 11 9L4 21Zm0 0 14 8M4 21l14-8m0-2 3 1-3 1"/></svg><span>Google Play<small data-i18n="notReleased">Not released</small></span></a><a class="store-link" data-store="microsoft" data-placeholder="true" aria-disabled="true" tabindex="-1"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 3h8v8H3Zm10 0h8v8h-8ZM3 13h8v8H3Zm10 0h8v8h-8Z"/></svg><span>Microsoft Store<small data-i18n="notReleased">Not released</small></span></a></div><button class="privacy-link" type="button" data-privacy="tomatoes"><span data-i18n="privacy">Privacy notice</span><span class="tiny-plus" aria-hidden="true">+</span></button></div>
+        </article>
+        <article class="app-card" data-app="doomscroll">
+          <div class="app-art doom-art" aria-hidden="true"><div class="app-art-grid"></div><span class="art-label storage-metric" data-i18n="wastedStorage">Wasted storage: 0 MB x 0 Downloads = 0 MB</span><div class="doom-icon"><svg viewBox="0 0 120 120"><rect x="35" y="13" width="50" height="91" rx="8"/><path d="M47 32h26M47 43h26M47 54h19M54 66v21m-9-9 9 9 9-9"/><path d="M53 96h14"/></svg></div><span class="art-label" data-i18n-html="doomArt">ENDLESS INPUT.</span><span class="art-stamp">DOOM<br>SCROLL</span></div>
+          <div class="app-content"><div class="app-meta"><span class="concept-label" data-i18n="concept">Unreleased concept</span></div><h3>DOOMSCROLL</h3><p class="app-description" data-i18n="doomDesc">An infinite scrolling app that tracks the time you spend using it.</p><div class="store-links"><a class="store-link" data-store="google" data-placeholder="true" aria-disabled="true" tabindex="-1"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m4 3 11 9L4 21Zm0 0 14 8M4 21l14-8m0-2 3 1-3 1"/></svg><span>Google Play<small data-i18n="notReleased">Not released</small></span></a><a class="store-link" data-store="microsoft" data-placeholder="true" aria-disabled="true" tabindex="-1"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 3h8v8H3Zm10 0h8v8h-8ZM3 13h8v8H3Zm10 0h8v8h-8Z"/></svg><span>Microsoft Store<small data-i18n="notReleased">Not released</small></span></a></div><button class="privacy-link" type="button" data-privacy="doomscroll"><span data-i18n="privacy">Privacy notice</span><span class="tiny-plus" aria-hidden="true">+</span></button></div>
+        </article>
+        <article class="app-card" data-app="notnow">
+          <div class="app-art notnow-art" aria-hidden="true"><div class="app-art-grid"></div><span class="art-label storage-metric" data-i18n="wastedStorage">Wasted storage: 0 MB x 0 Downloads = 0 MB</span><div class="notnow-window"><div class="fake-titlebar"><span>not_now.exe</span><span>×</span></div><div class="notnow-symbol">×</div><div class="fake-dialog-button" data-i18n="later">LATER.</div></div><span class="art-label" data-i18n-html="notnowArt">YOUR TASKS.</span><span class="art-stamp">NOT<br>NOW.</span></div>
+          <div class="app-content"><div class="app-meta"><span class="concept-label" data-i18n="concept">Unreleased concept</span></div><h3>NOT NOW</h3><p class="app-description" data-i18n="notnowDesc">A to-do list sorted by priority</p><div class="store-links"><a class="store-link" data-store="google" data-placeholder="true" aria-disabled="true" tabindex="-1"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m4 3 11 9L4 21Zm0 0 14 8M4 21l14-8m0-2 3 1-3 1"/></svg><span>Google Play<small data-i18n="notReleased">Not released</small></span></a><a class="store-link" data-store="microsoft" data-placeholder="true" aria-disabled="true" tabindex="-1"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 3h8v8H3Zm10 0h8v8h-8ZM3 13h8v8H3Zm10 0h8v8h-8Z"/></svg><span>Microsoft Store<small data-i18n="notReleased">Not released</small></span></a></div><button class="privacy-link" type="button" data-privacy="notnow"><span data-i18n="privacy">Privacy notice</span><span class="tiny-plus" aria-hidden="true">+</span></button></div>
+        </article>
+      </div>
+      <div class="carousel-controls"><button type="button" id="apps-prev" aria-controls="app-track" aria-label="Previous" data-label="previous" disabled><span aria-hidden="true">&lt;&lt;</span></button><span id="apps-page" role="status" aria-live="polite">1 / 4</span><button type="button" id="apps-next" aria-controls="app-track" aria-label="Next" data-label="next"><span aria-hidden="true">&gt;&gt;</span></button></div>
+      </div>
+      <p class="apps-disclaimer" data-i18n="conceptNote">Spaces for future products</p>
+    </section>
+
+    <section class="contact section" id="contact" aria-labelledby="contact-title">
+      <div class="contact-wallpaper" aria-hidden="true"></div>
+      <div class="section-top"><span class="mono">ERR_CONNECTION_REFUSED</span></div>
+      <div class="contact-layout"><div><h2 id="contact-title" data-i18n-html="contactTitle">Contact<span class="acid">.</span></h2><p class="contact-copy" data-i18n="social">I'm not going to bother making social media accounts for this brand either. Or at least not for now. I don't know. Here's my email:</p><a class="no-socials" href="mailto:wasteofstorage0@gmail.com">wasteofstorage0@gmail.com</a></div><div class="error-window"><div class="error-titlebar"><span>social_life.exe</span><button type="button" id="close-error" aria-label="Close error window" data-label="closeError">×</button></div><div class="error-body"><span class="error-icon" aria-hidden="true">!</span><div><p data-i18n="errorTitle">Connection not found.</p><span data-i18n="errorText">Have you tried not contacting us?</span></div></div><button type="button" class="error-ok" id="error-ok" data-i18n="errorButton">Understandable.</button></div></div>
+      <p class="contact-result" id="contact-result" role="status"></p>
+    </section>
+  </main>
+  <footer><a class="footer-brand" href="#top">WASTE OF STORAGE<span class="acid">*</span></a><span data-i18n="footer">All bytes wasted.</span><a href="#top" data-i18n="backTop">back</a></footer>
+  <dialog id="privacy-dialog" aria-labelledby="privacy-title" aria-describedby="privacy-body"><div class="dialog-top"><span class="mono">privacy_notice.txt</span><button class="dialog-close" type="button" aria-label="Close" data-label="close">×</button></div><div class="dialog-content"><span class="concept-label" data-i18n="concept">Unreleased concept</span><h2 id="privacy-title">DOOMSCROLL</h2><p id="privacy-body" data-i18n="privacyBody">This app is a placeholder. Its privacy notice will be published here before a real release.</p><button class="dialog-done" type="button" data-i18n="gotIt">Got it.</button></div></dialog>
+  <noscript><p class="noscript">English version. Enable JavaScript for the language switch, effects and privacy dialogs. All five apps are unreleased placeholders.</p></noscript>
+</body>
+</html>
